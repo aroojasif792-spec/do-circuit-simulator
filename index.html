@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DC Circuit Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>DC Circuit Simulator</h2>
+
+    <nav>
+        <button>Undo</button>
+        <button>Redo</button>
+        <button>Save</button>
+        <button>Load</button>
+        <button>PNG</button>
+        <button>Sample</button>
+        <button>Clear</button>
+        <button id="run">Run</button>
+    </nav>
+</header>
+
+<main class="layout">
+
+    <aside class="tools">
+        <h3>TOOLS</h3>
+        <button>Select</button>
+        <button id="rotate">Rotate</button>
+        <button>Wire</button>
+        <button>Resistor</button>
+        <button>DC Source</button>
+        <button>Ground</button>
+        <button>Switch</button>
+        <button>Current Source</button>
+        <button>Ammeter</button>
+        <button>Voltmeter</button>
+        <button>Erase</button>
+    </aside>
+
+    <section class="workspace">
+        <h3>Circuit Workspace</h3>
+        <div id="circuit">
+            <p>Your circuit will appear here.</p>
+        </div>
+    </section>
+
+    <aside class="results">
+        <h3>SOLUTION & NODE VOLTAGES</h3>
+        <p id="status">Not solved yet</p>
+
+        <h3>CIRCUIT ELEMENTS & ANSWERS</h3>
+
+        <table>
+            <tr>
+                <th>Element</th>
+                <th>Value</th>
+                <th>Voltage</th>
+                <th>Current</th>
+            </tr>
+        </table>
+
+        <p id="result">Click Run to solve the circuit.</p>
+    </aside>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
